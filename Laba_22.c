@@ -50,7 +50,7 @@ void transform(TFun f, double a, double h) {
 }
 
 int main() {
-    setlocale(LC_CTYPE, "");
+    setlocale(LC_CTYPE, "ru_RU.UTF-8");
 
     double a, b, h, x;
     int k, n;
